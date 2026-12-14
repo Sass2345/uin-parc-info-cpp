@@ -14,7 +14,7 @@ Chaque membre contribue au code, aux tests et à la documentation, et les rôles
 | :--- | :--- | :--- |
 | `[Prénom Nom - Membre 1]` | `Poste`, `Logiciel`, `Laboratoire` (états, caractéristiques, logiciels requis, disponibilité) | Responsable de conception |
 | `[Prénom Nom - Membre 2]` | `Reservation` et lien avec les usagers du socle (`Etudiant`, `Enseignant`, quotas, conflits, persistance/CLI) | Responsable de livraison |
-| `[Prénom Nom - Membre 3]` | `Incident` (cycle de vie, suivi) et patrons de conception (`Observer`, `Command`), tests et qualité | Responsable qualité |
+| `[Hassane Abdoulaye Hassane - Membre 3]` | `Incident` (cycle de vie, suivi) et patrons de conception (`Observer`, `Command`), tests et qualité | Responsable qualité |
 
 ## Prérequis
 
