@@ -18,6 +18,10 @@ namespace uin
         if (etat_ != EtatIncident::EnCours) return false;
         etat_ = EtatIncident::Resolu;
         return true;
-    }    
+    } 
+    bool Incident::definirEtat(EtatIncident nouvelEtat) {
+        etat_ = nouvelEtat;
+        return true;
+    }   
 } // namespace uin  
 

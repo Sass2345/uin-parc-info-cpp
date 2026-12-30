@@ -16,7 +16,8 @@ namespace uin {
 
         bool prendreEncharge();
         bool resoudre();
-
+        bool definirEtat(EtatIncident nouvelEtat);
+        
     private:
      int id_;
      std::string codePoste_;
