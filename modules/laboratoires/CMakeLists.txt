@@ -1,10 +1,11 @@
-cmake_minimum_required(version 3.28)
+cmake_minimum_required(VERSION 3.28)
 project(uin_laboratoires LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_library(uin_laboratoires src/incident.cpp)
+add_library(uin_laboratoires src/incident.cpp
+src/registre_incidents.cpp)
 target_include_directories(uin_laboratoires PUBLIC include)
 target_compile_options(uin_laboratoires PRIVATE -Wall -Wextra)
 
