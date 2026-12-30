@@ -12,4 +12,15 @@ if(UIN_ACTIVER_SANITIZERS)
 endif()
 
 enable_testing()
+
+add_library(uin_parc
+    src/Reservation.cpp
+    src/GestionnaireReservations.cpp)
+target_include_directories(uin_parc PUBLIC include)
+target_compile_options(uin_parc PRIVATE -Wall -Wextra)
+
+add_executable(test_reservation_parc tests/test_reservation_parc.cpp)
+target_link_libraries(test_reservation_parc PRIVATE uin_parc)
+add_test(NAME test_reservation_parc COMMAND test_reservation_parc)
+
 add_subdirectory(modules/laboratoires)
