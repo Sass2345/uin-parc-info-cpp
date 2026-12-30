@@ -1,2 +1,5 @@
+build/
+test_incident
+compile_commands.json
 rapport.txt
 verification_finale.sh
