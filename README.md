@@ -12,8 +12,8 @@ Chaque membre contribue au code, aux tests et à la documentation, et les rôles
 
 | Membre | Domaine / tâches principales | Rôle jalon 1 / 2 |
 | :--- | :--- | :--- |
-| `[Prénom Nom - Membre 1]` | `Poste`, `Logiciel`, `Laboratoire` (états, caractéristiques, logiciels requis, disponibilité) | Responsable de conception |
-| `[Prénom Nom - Membre 2]` | `Reservation` et lien avec les usagers du socle (`Etudiant`, `Enseignant`, quotas, conflits, persistance/CLI) | Responsable de livraison |
+| `[Issaka Ridouane - Membre 1]` | `Poste`, `Logiciel`, `Laboratoire` (états, caractéristiques, logiciels requis, disponibilité) | Responsable de conception |
+| `[Seydou Roro Abdoul Raouf- Membre 2]` | `Reservation` et lien avec les usagers du socle (`Etudiant`, `Enseignant`, quotas, conflits, persistance/CLI) | Responsable de livraison |
 | `[Hassane Abdoulaye Hassane - Membre 3]` | `Incident` (cycle de vie, suivi) et patrons de conception (`Observer`, `Command`), tests et qualité | Responsable qualité |
 
 ## Prérequis
